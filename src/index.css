@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap");
+
+body,
+html,
+#root {
+  font-family: "Montserrat", "Outfit", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  font-family: "Montserrat", "Outfit", Arial, Helvetica, sans-serif;
+}
