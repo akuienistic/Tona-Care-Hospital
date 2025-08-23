@@ -42,7 +42,7 @@ function Footer() {
             <div className="mb-5 flex items-center justify-center gap-2 text-white">
               <FaEnvelope className="inline-block text-white" />
               <a
-                href="mailto:meditestclinic1@gmail.com"
+                href="mailto:tonacarehospitalplc@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-blue-600"
